@@ -1,0 +1,15 @@
+# robots.txt for DEEGOLD TREATS
+# Allow all search engines to crawl the website
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.deegoldtreats.com/sitemap.xml
+
+# Crawl-delay (optional - adjust as needed)
+Crawl-delay: 10
+
+# Disallow specific paths if needed (currently none)
+# Disallow: /admin/
+# Disallow: /private/

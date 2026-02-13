@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Order Nigerian Meals Online - Menu & Pricing | DEEGOLD TREATS Lagos</title>
+    <meta name="description" content="Order delicious Nigerian meals online in Lagos. Browse our menu of jollof rice, fried rice, small chops, and more. Same-day delivery available.">
+    <meta name="keywords" content="order Nigerian food Lagos, food delivery Lagos, jollof rice order, small chops Lagos, Nigerian catering menu">
+    <meta name="author" content="DEEGOLD TREATS">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Order Nigerian Meals Online - DEEGOLD TREATS">
+    <meta property="og:description" content="Order delicious Nigerian meals online. Browse our menu and get same-day delivery in Lagos.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.deegoldtreats.com/order.html">
+    <meta property="og:image" content="https://www.deegoldtreats.com/images/logo.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.deegoldtreats.com/order.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/Deegold logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- Structured Data - Menu Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "DEEGOLD TREATS",
+      "servesCuisine": "Nigerian",
+      "hasMenu": {
+        "@type": "Menu",
+        "hasMenuSection": [
+          {
+            "@type": "MenuSection",
+            "name": "Nigerian Meals",
+            "description": "Traditional Nigerian dishes"
+          },
+          {
+            "@type": "MenuSection",
+            "name": "Small Chops",
+            "description": "Finger foods and appetizers"
+          }
+        ]
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/Deegold logo.png" alt="DEEGOLD TREATS Logo">
+                        <span class="logo-text">DEEGOLD TREATS</span>
+                    </a>
+                    
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="order.html" class="nav-link active">Order Now</a></li>
+                        <li><a href="event-booking.html" class="nav-link">Book Event</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <a href="#menu" class="btn btn-primary-nav">Browse Menu</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Order Your Favorite Meals</h1>
+                <p class="page-subtitle">Fresh, delicious Nigerian cuisine delivered to your doorstep</p>
+            </div>
+        </section>
+
+        <!-- Location Selection Section -->
+        <section class="location-selection" id="location">
+            <div class="container">
+                <div class="location-box">
+                    <h2 class="section-title">Select Your Location</h2>
+                    <p class="location-description">Choose your delivery location to continue</p>
+                    
+                    <div class="location-options">
+                        <div class="location-card" data-location="mainland">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Lagos Mainland</h3>
+                            <p>No minimum order</p>
+                            <button class="btn btn-outline select-location-btn">Select Location</button>
+                        </div>
+                        
+                        <div class="location-card" data-location="island">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Lagos Island</h3>
+                            <p class="minimum-order">Minimum order: ₦30,000</p>
+                            <button class="btn btn-outline select-location-btn">Select Location</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section" id="menu" style="display: none;">
+            <div class="container">
+                <!-- Sticky Cart Summary Bar -->
+                <div class="cart-sticky-bar" id="cartStickyBar">
+                    <div class="cart-summary">
+                        <span class="cart-items-count">0 items</span>
+                        <span class="cart-total">₦0</span>
+                    </div>
+                    <button class="btn btn-primary btn-small view-cart-btn">
+                        <i class="fas fa-shopping-cart"></i> View Cart
+                    </button>
+                </div>
+
+                <!-- Selected Location Badge -->
+                <div class="selected-location-badge">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="selectedLocationText">Lagos Mainland</span>
+                    <button class="change-location-btn">Change</button>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="category-filter">
+                    <button class="category-btn active" data-category="all">All Items</button>
+                    <button class="category-btn" data-category="nigerian-meals">Nigerian Meals</button>
+                    <button class="category-btn" data-category="small-chops">Small Chops</button>
+                    <button class="category-btn" data-category="food-trays">Food Trays</button>
+                    <button class="category-btn" data-category="breakfast">Breakfast</button>
+                    <button class="category-btn" data-category="soups">Soups & Swallow</button>
+                    <button class="category-btn" data-category="continental">Continental</button>
+                </div>
+
+                <!-- Menu Items Grid -->
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Nigerian Meals -->
+                    <article class="menu-item" data-category="nigerian-meals">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=500&h=400&fit=crop" 
+                                 alt="Jollof Rice with Chicken" loading="lazy">
+                            <div class="popular-badge">Popular</div>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Jollof Rice with Chicken</h3>
+                            <p class="menu-item-description">Classic Nigerian jollof rice served with grilled chicken, fried plantain, and coleslaw</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦3,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="nigerian-meals">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1633945274331-bf6409191468?w=500&h=400&fit=crop" 
+                                 alt="Fried Rice" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Premium Fried Rice</h3>
+                            <p class="menu-item-description">Colorful fried rice loaded with vegetables, prawns, and your choice of protein</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦3,800</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="nigerian-meals">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500&h=400&fit=crop" 
+                                 alt="Ayamase Designer Stew" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Ayamase Designer Stew</h3>
+                            <p class="menu-item-description">Authentic green pepper sauce with assorted meat, served with white rice or yam</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦5,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="nigerian-meals">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=500&h=400&fit=crop" 
+                                 alt="Coconut Rice" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Coconut Rice Special</h3>
+                            <p class="menu-item-description">Fragrant coconut rice with mixed vegetables and grilled fish</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦4,200</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Small Chops -->
+                    <article class="menu-item" data-category="small-chops">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1619740455993-9e66be35d3f4?w=500&h=400&fit=crop" 
+                                 alt="Small Chops Platter" loading="lazy">
+                            <div class="popular-badge best-seller">Best Seller</div>
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Mixed Small Chops (50 pieces)</h3>
+                            <p class="menu-item-description">Spring rolls, puff puff, samosa, chicken wings, and fish rolls</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦15,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="small-chops">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=500&h=400&fit=crop" 
+                                 alt="Puff Puff" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Puff Puff (20 pieces)</h3>
+                            <p class="menu-item-description">Fluffy Nigerian donuts, perfectly sweetened and golden brown</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦3,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="small-chops">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1619740455993-9e66be35d3f4?w=500&h=400&fit=crop" 
+                                 alt="Spring Rolls" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Spring Rolls (30 pieces)</h3>
+                            <p class="menu-item-description">Crispy spring rolls filled with vegetables and minced meat</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦8,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="small-chops">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500&h=400&fit=crop" 
+                                 alt="Chicken Wings" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Grilled Chicken Wings (20 pieces)</h3>
+                            <p class="menu-item-description">Marinated and grilled to perfection with special sauce</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦7,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Food Trays -->
+                    <article class="menu-item" data-category="food-trays">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&h=400&fit=crop" 
+                                 alt="Party Tray" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Party Tray (Serves 10)</h3>
+                            <p class="menu-item-description">Jollof rice, fried rice, chicken, beef, and moin moin</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦35,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="food-trays">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&h=400&fit=crop" 
+                                 alt="Corporate Lunch Tray" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Corporate Lunch Tray (Serves 15)</h3>
+                            <p class="menu-item-description">Assorted rice meals with proteins and sides in individual packs</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦52,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Breakfast -->
+                    <article class="menu-item" data-category="breakfast">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=500&h=400&fit=crop" 
+                                 alt="Breakfast Deluxe" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">English Breakfast Deluxe</h3>
+                            <p class="menu-item-description">Pancakes, scrambled eggs, sausages, baked beans, and fresh juice</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦4,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="breakfast">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=500&h=400&fit=crop" 
+                                 alt="Akara and Pap" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Akara & Pap Combo</h3>
+                            <p class="menu-item-description">Traditional bean cakes with smooth corn pap and bread</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦2,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Soups & Swallow -->
+                    <article class="menu-item" data-category="soups">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=400&fit=crop" 
+                                 alt="Egusi Soup" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Egusi Soup with Assorted</h3>
+                            <p class="menu-item-description">Rich melon soup with assorted meat and your choice of swallow</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦4,200</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="soups">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=400&fit=crop" 
+                                 alt="Efo Riro" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Efo Riro with Assorted</h3>
+                            <p class="menu-item-description">Vegetable soup with assorted meat, fish, and your choice of swallow</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦4,000</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Continental -->
+                    <article class="menu-item" data-category="continental">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&h=400&fit=crop" 
+                                 alt="Pasta" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Creamy Pasta with Chicken</h3>
+                            <p class="menu-item-description">Penne pasta in creamy sauce with grilled chicken and vegetables</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦5,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item" data-category="continental">
+                        <div class="menu-item-image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500&h=400&fit=crop" 
+                                 alt="Grilled Seafood" loading="lazy">
+                        </div>
+                        <div class="menu-item-content">
+                            <h3 class="menu-item-name">Grilled Seafood Platter</h3>
+                            <p class="menu-item-description">Fresh grilled prawns, fish, calamari with spicy sauce and sides</p>
+                            <div class="menu-item-footer">
+                                <span class="menu-item-price">₦8,500</span>
+                                <div class="quantity-controls">
+                                    <button class="qty-btn minus-btn">-</button>
+                                    <input type="number" class="qty-input" value="0" min="0" readonly>
+                                    <button class="qty-btn plus-btn">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Modal -->
+        <div class="cart-modal" id="cartModal">
+            <div class="cart-modal-content">
+                <div class="cart-modal-header">
+                    <h2>Your Order</h2>
+                    <button class="close-modal-btn">&times;</button>
+                </div>
+                
+                <div class="cart-modal-body">
+                    <div id="cartItems" class="cart-items-list">
+                        <!-- Cart items will be inserted here -->
+                    </div>
+                    
+                    <div id="emptyCartMessage" class="empty-cart-message">
+                        <i class="fas fa-shopping-cart"></i>
+                        <p>Your cart is empty</p>
+                        <button class="btn btn-primary close-modal-btn">Browse Menu</button>
+                    </div>
+                </div>
+                
+                <div class="cart-modal-footer">
+                    <div class="cart-total-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">₦0</span>
+                    </div>
+                    <div class="cart-total-row total">
+                        <span>Total:</span>
+                        <span id="cartTotal">₦0</span>
+                    </div>
+                    
+                    <div id="minimumOrderWarning" class="minimum-order-warning" style="display: none;">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Lagos Island orders require a minimum of ₦30,000</p>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-large" id="proceedToWhatsApp">
+                        <i class="fab fa-whatsapp"></i> Proceed to WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <img src="assets/images/Deegold logo.png" alt="DEEGOLD TREATS">
+                        <span>DEEGOLD TREATS</span>
+                    </div>
+                    <p class="footer-description">
+                        Lagos' premier luxury catering service, delivering exquisite Nigerian cuisine 
+                        and unforgettable event experiences.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/deegoldtreats" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/deegoldtreats" target="_blank" rel="noopener" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/deegoldtreats" target="_blank" rel="noopener" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://wa.me/2348132224040" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="order.html">Order Meals</a></li>
+                        <li><a href="event-booking.html">Book Event</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="order.html">Nigerian Meals</a></li>
+                        <li><a href="order.html">Small Chops</a></li>
+                        <li><a href="order.html">Food Trays</a></li>
+                        <li><a href="event-booking.html">Catering Packages</a></li>
+                        <li><a href="order.html">Holiday Specials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Lagos, Nigeria</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+234XXXXXXXXXX">+234 XXX XXX XXXX</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@deegoldtreats.com">info@deegoldtreats.com</a>
+                        </li>
+                        <li>
+                            <i class="far fa-clock"></i>
+                            <span>Mon - Sun: 8:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 DEEGOLD TREATS. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/order.js"></script>
+</body>
+</html>
